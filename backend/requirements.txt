@@ -1,0 +1,29 @@
+# Web framework & server
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# HTTP clients
+httpx>=0.26.0
+requests>=2.31.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Validation & models
+pydantic>=2.5.0
+
+# OpenAI (image edit, chat)
+openai>=1.12.0
+
+# Image processing
+Pillow>=10.2.0
+
+# Ethereum / NFT minting
+web3>=6.0.0
+eth-account>=0.10.0
+
+# Coinbase Developer Platform (CDP) – balance, JWT
+cdp-sdk>=1.37.0
+
+# MCP server (mcp/server.py)
+fastmcp>=2.14.0
