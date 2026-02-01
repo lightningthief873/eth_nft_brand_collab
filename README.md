@@ -1,27 +1,32 @@
 ---
 
-# NFT Brand Customizer
+# NFT Brand Collaborator
 
-**NFT Brand Customizer** is a full-stack NFT dashboard application that allows users to:
+**NFT Brand Collaborator** is a comprehensive full-stack NFT dashboard application that enables brands and creators to collaborate on NFT projects. The platform allows users to:
 
 * Connect Ethereum wallets (Coinbase Wallet, MetaMask)
 * View and manage multiple NFT collections
-* Mint custom branded NFTs on Ethereum
-* Fetch floor prices using **OpenSea MCP**
+* Mint custom branded NFTs on Ethereum blockchain
+* Fetch real-time floor prices using **OpenSea MCP** integration
 * Explore NFT metadata and details across Ethereum
+* Edit and customize existing NFTs with brand overlays
+* Track NFT balances and collection analytics
 
-The application is built with **Python backend**, **React/Next.js frontend**, and integrates with Ethereum blockchain.
+The application is built with **Python FastAPI backend**, **React/Next.js frontend**, and integrates seamlessly with Ethereum blockchain for decentralized NFT operations.
 
 ---
 
 ## Features
 
-* **Wallet Integration**: Securely connect Ethereum wallets (Coinbase Wallet, MetaMask).
-* **NFT Collection Viewer**: Browse NFTs from multiple collections.
-* **NFT Minting**: Mint custom branded NFTs directly on Ethereum blockchain.
-* **OpenSea MCP Integration**: Fetch live floor prices for NFT collections.
-* **Ethereum Blockchain Support**: Full Ethereum integration with ERC-721 standard.
-* **Real-time Updates**: Dynamic updates for NFT balances and floor prices.
+* **Wallet Integration**: Securely connect Ethereum wallets (Coinbase Wallet, MetaMask) with full Web3 support.
+* **NFT Collection Viewer**: Browse and explore NFTs from multiple collections with rich metadata display.
+* **NFT Minting**: Mint custom branded NFTs directly on Ethereum blockchain with ERC-721 standard compliance.
+* **OpenSea MCP Integration**: Fetch live floor prices and market data for NFT collections via OpenSea API.
+* **Ethereum Blockchain Support**: Full Ethereum integration with support for Sepolia testnet and mainnet.
+* **Real-time Updates**: Dynamic updates for NFT balances, floor prices, and collection statistics.
+* **Brand Customization**: Apply brand overlays and customizations to NFT images before minting.
+* **Multi-Collection Support**: View and manage NFTs across different collections simultaneously.
+* **Metadata Management**: Comprehensive NFT metadata handling with IPFS support (optional).
 
 ---
 
@@ -284,8 +289,43 @@ Key packages:
 
 ---
 
+## Project Structure
+
+```
+nft-brand-collaborator/
+├── backend/                 # Python FastAPI backend
+│   ├── app.py              # Main API server
+│   ├── mcp/                # OpenSea MCP server integration
+│   ├── NFTminting/         # NFT minting logic and smart contracts
+│   │   ├── contracts/      # Solidity smart contracts (Hardhat)
+│   │   └── cadence/        # Flow blockchain contracts (optional)
+│   └── requirements.txt    # Python dependencies
+├── frontend/               # Next.js React frontend
+│   ├── src/
+│   │   ├── pages/          # Next.js pages and API routes
+│   │   └── styles/         # Global styles
+│   └── package.json        # Node.js dependencies
+├── README.md               # Project documentation
+├── LICENSE                 # MIT License
+└── mcp-config.example.json # MCP configuration example
+```
+
+## Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## Support
+
+For issues, questions, or contributions, please open an issue on the GitHub repository.
+
 ## License
 
-MIT License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
