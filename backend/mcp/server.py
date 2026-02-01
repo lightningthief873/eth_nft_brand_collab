@@ -18,13 +18,17 @@ dotenv.load_dotenv()
 OPENSEA_MCP_KEY = os.getenv("OPENSEA_MCP_KEY")
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 
+# OpenSea MCP: Streamable HTTP (recommended)
+# URL: https://mcp.opensea.io/mcp
+# Config: { "url": "https://mcp.opensea.io/mcp", "headers": { "Authorization": "Bearer ACCESS_TOKEN" } }
 class OpenSeaMCPClient:
-    def __init__(self, api_key):
+    def __init__(self, api_key: Optional[str] = None):
+        token = api_key or OPENSEA_MCP_KEY
         self.base_url = "https://mcp.opensea.io/mcp"
         self.headers = {
-            "Authorization": f"Bearer {OPENSEA_MCP_KEY}",
+            "Authorization": f"Bearer {token}",
             "Content-Type": "application/json",
-            "Accept": "application/json, text/event-stream"
+            "Accept": "application/json, text/event-stream",
         }
         self.request_id = 1
         self.session_id = None

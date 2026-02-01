@@ -23,12 +23,13 @@ OPENSEA_MCP_KEY = os.getenv("OPENSEA_MCP_KEY")
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 
 # =========================
-# MCP Client
+# MCP Client (Streamable HTTP – OpenSea recommended format)
 # =========================
+# URL: https://mcp.opensea.io/mcp
+# Auth: Bearer ACCESS_TOKEN (set OPENSEA_MCP_KEY in .env)
 class OpenSeaMCPClient:
     def __init__(self, api_key: str):
         self.base_url = "https://mcp.opensea.io/mcp"
-        # IMPORTANT: use the provided api_key, do NOT hardcode
         self.headers = {
             "Authorization": f"Bearer {api_key}",
             "Content-Type": "application/json",
