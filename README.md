@@ -69,13 +69,17 @@ The application is built with **Python FastAPI backend**, **React/Next.js fronte
 
 ---
 
+## Quick Start
+
+For a quick setup guide with step-by-step API key configuration, see [TESTING.md](TESTING.md).
+
 ## Installation & Setup
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/nft-brand-customizer.git
-cd nft-brand-customizer
+git clone https://github.com/your-username/nft-brand-collaborator.git
+cd nft-brand-collaborator
 ```
 
 ---
