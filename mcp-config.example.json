@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "OpenSea": {
+      "url": "https://mcp.opensea.io/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_OPENSEA_MCP_ACCESS_TOKEN"
+      }
+    }
+  }
+}
